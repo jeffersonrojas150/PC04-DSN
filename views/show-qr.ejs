@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="/style.css">
+    <title>Configurar 2FA</title>
+</head>
+<body>
+    <div class="container">
+        <h1>Configura 2FA</h1>
+        <p>1. Abre Google Authenticator.</p>
+        <p>2. Escanea este código:</p>
+        <img src="<%= qr %>" alt="QR Code">
+        <p style="font-size: 0.8rem; background: #f4f4f4; padding: 5px; border-radius: 4px;">Código manual: <b><%= secret %></b></p>
+        <a href="/login"><button>Listo, ir a Login</button></a>
+    </div>
+</body>
+</html>

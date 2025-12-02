@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="/style.css">
+    <title>Verificación</title>
+</head>
+<body>
+    <div class="container">
+        <h1>Verificación de 2 Pasos</h1>
+        <p>Ingresa el código de 6 dígitos:</p>
+        <form action="/2fa" method="POST">
+            <input type="text" name="token" placeholder="000000" required autocomplete="off" style="text-align: center; letter-spacing: 5px; font-size: 1.2rem;">
+            <button type="submit">Verificar</button>
+        </form>
+    </div>
+</body>
+</html>

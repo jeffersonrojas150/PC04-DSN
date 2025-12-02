@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/style.css">
+    <title>Lab Cloud</title>
+</head>
+<body>
+    <div class="container">
+        <h1>Laboratorio Cloud</h1>
+        <% if(user) { %>
+            <div class="success">
+                <p>¡Bienvenido, <%= user.username %>!</p>
+                <p>Has iniciado sesión con seguridad 2FA.</p>
+            </div>
+            <a href="/logout"><button>Cerrar Sesión</button></a>
+        <% } else { %>
+            <p>Acceso seguro a la plataforma.</p>
+            <a href="/login"><button style="margin-bottom: 10px;">Iniciar Sesión</button></a>
+            <p style="margin-top: 10px; font-size: 0.9rem;">¿No tienes cuenta? <a href="/register">Regístrate aquí</a></p>
+        <% } %>
+    </div>
+</body>
+</html>
